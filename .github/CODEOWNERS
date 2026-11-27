@@ -1,0 +1,7 @@
+# QA & Protocol Contracts Team ownership
+/contracts/         @zama-ai/fhevm-protocol-contracts @zama-ai/qa
+
+/sdk-attestations/  @zama-ai/fhevm-protocol-contracts @zama-ai/qa
+
+# QA owns CI/CD + repo automation
+/.github/           @zama-ai/qa
