@@ -1,3 +1,3 @@
 # contracts/
 
-fhEVM contracts, starting from release `v0.14.7`.
+FHEVM contracts, starting from release `v0.14.7`.

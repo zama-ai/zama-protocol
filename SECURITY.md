@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-If you find a security-related bug in any Zama fhEVM component, we ask you for responsible disclosure and for giving us time to react, analyze and ship a fix before any public disclosure.
+If you find a security-related bug in any Zama FHEVM component, we ask you for responsible disclosure and for giving us time to react, analyze and ship a fix before any public disclosure.
 
 **Primary channel:** email [security@zama.ai](mailto:security@zama.ai).
 
@@ -16,7 +16,7 @@ Once "Private vulnerability reporting" is enabled on this repository, you may al
 
 ## Scope
 
-This policy covers the Zama repositories and artifacts that make up the fhEVM protocol stack, including:
+This policy covers the Zama repositories and artifacts that make up the FHEVM protocol stack, including:
 
 - `zama-ai/zama-protocol` — this repo (contracts source + SDK attestation bundles).
 - `zama-ai/fhevm` — core monorepo (private; source of truth for SDK, contracts, coprocessor, relayer, gateway).
