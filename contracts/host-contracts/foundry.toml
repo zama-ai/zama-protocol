@@ -1,0 +1,32 @@
+[profile.default]
+src = 'contracts'
+out = 'out'
+libs = ['node_modules', 'lib', "dependencies"]
+test = 'test'
+cache_path  = 'cache_forge'
+solc = '0.8.24'
+cbor_metadata = false
+bytecode_hash = 'none'
+optimizer = true
+optimizer_runs = 200
+# HCULimit tests assert transient HCU state across calls in one test transaction.
+isolate = false
+
+remappings = [
+    '@fhevm-foundry/=./fhevm-foundry/',
+    '@fhevm-host-contracts/=./',
+    'forge-std/=dependencies/forge-std-1.11.0/src/'
+
+]
+
+[fuzz]
+# The number of fuzz runs for fuzz tests
+runs = 2560
+
+[profile.default.invariant]
+runs = 512
+depth = 48
+fail_on_revert = true
+
+[dependencies]
+forge-std = "1.11.0"

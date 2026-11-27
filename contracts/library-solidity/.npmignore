@@ -1,0 +1,7 @@
+*
+!lib/**
+!config/**
+!package.json
+!README.md
+!LICENSE
+lib/bridge/
