@@ -4,6 +4,10 @@
 
 If you find a security-related bug in any Zama FHEVM component, we ask you for responsible disclosure and for giving us time to react, analyze and ship a fix before any public disclosure.
 
+### Bug bounty 
+
+Vulnerabilities in the contracts covered by the Zama bug bounty (the FHEVM host contracts on Ethereum mainnet, the confidential token wrappers registered in the ConfidentialTokenWrappersRegistry, and the registry itself) should be reported through Immunefi to be eligible for a reward: https://immunefi.com/bug-bounty/zama/. For everything else, use the channel below.
+
 **Primary channel:** email [security@zama.ai](mailto:security@zama.ai).
 
 Please include:
