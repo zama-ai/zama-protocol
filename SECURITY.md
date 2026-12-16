@@ -2,30 +2,17 @@
 
 ## Reporting a vulnerability
 
-If you find a security-related bug in any Zama FHEVM component, we ask you for responsible disclosure and for giving us time to react, analyze and ship a fix before any public disclosure.
+### Bug bounty (Immunefi)
 
-### Bug bounty 
+Zama runs a bug bounty on Immunefi for some of its smart contracts, listed in the program's scope table: https://immunefi.com/bug-bounty/zama/information/
 
-Vulnerabilities in the contracts covered by the Zama bug bounty (the FHEVM host contracts on Ethereum mainnet, the confidential token wrappers registered in the ConfidentialTokenWrappersRegistry, and the registry itself) should be reported through Immunefi to be eligible for a reward: https://immunefi.com/bug-bounty/zama/. For everything else, use the channel below.
+> **Smart contract vulnerabilities covered by the bounty can be considered for a reward only if they are reported through Immunefi.** A report sent through any other channel (email, GitHub Security Advisories, GitHub issues) is not eligible for a reward, even if the vulnerability is valid and in the Immunefi scope.
 
-**Primary channel:** email [security@zama.ai](mailto:security@zama.ai).
+Reporting through Immunefi does not guarantee a reward: eligibility and amounts are determined under the Immunefi program's terms.
 
-Please include:
-- affected component (SDK, contracts, relayer, coprocessor, gateway, KMS),
-- reproduction steps,
-- assessed impact,
-- a proof-of-concept if you have one.
+### Everything else
 
-Once "Private vulnerability reporting" is enabled on this repository, you may also [open a draft advisory](https://github.com/zama-ai/zama-protocol/security/advisories/new) through the GitHub security flow.
-
-## Scope
-
-This policy covers the Zama repositories and artifacts that make up the FHEVM protocol stack, including:
-
-- `zama-ai/zama-protocol` — this repo (contracts source + SDK attestation bundles).
-- `zama-ai/fhevm` — core monorepo (private; source of truth for SDK, contracts, coprocessor, relayer, gateway).
-- SDK packages published under `@fhevm/*` on npm.
-- Contract source tarballs attached as release assets to this repo.
+For any other vulnerability, follow the [Zama Vulnerability Disclosure Policy](https://www.zama.org/security). It describes how to report, what is in scope and what is expected of researchers.
 
 ## Verifying released artifacts
 
