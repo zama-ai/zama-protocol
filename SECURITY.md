@@ -13,7 +13,3 @@ Reporting through Immunefi does not guarantee a reward: eligibility and amounts 
 ### Everything else
 
 For any other vulnerability, follow the [Zama Vulnerability Disclosure Policy](https://www.zama.org/security). It describes how to report, what is in scope and what is expected of researchers.
-
-## Verifying released artifacts
-
-Every SDK package published to npm from Zama CI carries a Sigstore bundle on the matching `zama-ai/zama-protocol` release. See [`sdk-attestations/README.md`](./sdk-attestations/README.md) for the one-command `gh attestation verify` consumer flow.
